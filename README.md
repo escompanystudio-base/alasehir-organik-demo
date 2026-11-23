@@ -1,1 +1,5 @@
-# Alaşehir Organik tasarım demosu`n`nBu bağımsız tasarım önizlemesidir. Gerçek sipariş ve ödeme alınmaz.
+# Alaşehir Organik tasarım demosu
+
+Alaşehir Organik için hazırlanmış mağaza tasarımı ve alışveriş akışı önizlemesi. Gerçek sipariş ve ödeme alınmaz.
+
+Canlı demo: https://escompanystudio-base.github.io/alasehir-organik-demo/
